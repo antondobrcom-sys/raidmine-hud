@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "raidminehud",
+  "version": "${version}",
+  "name": "RaidMine HUD",
+  "description": "Клиентский HUD для RaidMine: таймер ивентов, Смертельная шахта, радиус и время трапок/стана, кулдауны.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.raidminehud.RaidMineHud"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
